@@ -81,4 +81,9 @@
   <url>
     <loc>https://www.ashtangaayoga.com/yoga-for-beginners.html</loc>
   </url>
+  <url>
+    <loc>https://www.ashtangaayoga.com/yoga-classes-pricing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
