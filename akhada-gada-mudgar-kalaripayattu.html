@@ -791,7 +791,38 @@
 
     }
 
-  </style>
+  
+/* Colour-rich heritage gallery and refined Akhada palette */
+.akhada-page{--forest:#173b2e;--gold:#c89b50;--saffron:#c66b32;--earth:#8d4d32}
+.akhada-hero{background:radial-gradient(ellipse at 84% 18%,rgba(213,154,70,.32),transparent 28%),radial-gradient(ellipse at 8% 95%,rgba(161,83,43,.23),transparent 30%),linear-gradient(115deg,#10291f 0%,#1c4936 55%,#31523a 100%)}
+.akhada-hero:after{content:"";position:absolute;right:-70px;bottom:-180px;width:430px;height:430px;border:1px solid rgba(225,188,124,.22);border-radius:50%;box-shadow:0 0 0 22px rgba(225,188,124,.035),0 0 0 48px rgba(225,188,124,.025);pointer-events:none}
+.akhada-kicker:before{content:"✦";color:#d98b4b;margin-right:9px}
+.akhada-intro{background:linear-gradient(120deg,#fbf5e9,#f5eee0)}
+.akhada-quote{background:linear-gradient(145deg,#153a2d,#28523b);box-shadow:inset 0 0 0 5px rgba(201,164,92,.08)}
+.akhada-gallery{padding:78px 0;background:linear-gradient(180deg,#eee3d0,#f8f4eb);border-top:1px solid #e4d2b4;border-bottom:1px solid #e4d2b4}
+.akhada-gallery .akhada-heading{margin-bottom:30px}
+.akhada-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.akhada-photo{margin:0;background:#fff;border:1px solid #ddcba9;box-shadow:0 12px 28px rgba(60,42,24,.10);overflow:hidden;transition:transform .22s,box-shadow .22s}
+.akhada-photo:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(60,42,24,.16)}
+.akhada-photo img{display:block;width:100%;height:245px;object-fit:cover;background:#e6dcc9}
+.akhada-photo figcaption{padding:17px 19px 18px;border-top:3px solid #c58a45;display:flex;flex-direction:column;gap:4px}
+.akhada-photo figcaption strong{font:26px 'Cormorant Garamond',serif;color:#173b2e}
+.akhada-photo figcaption span{font-size:12px;color:#6e7468}
+.akhada-photo-credit{max-width:950px;margin:19px auto 0;text-align:center;color:#77766d;font-size:10px;line-height:1.7}
+.akhada-photo-credit a{color:#5c7049;text-decoration:underline}
+.akhada-practices{background:linear-gradient(180deg,#f8f4eb,#eee9dc)}
+.akhada-card{border-top:3px solid #c58a45}
+.akhada-card:nth-child(3n+2){border-top-color:#47744f}
+.akhada-card:nth-child(3n){border-top-color:#a65d3b}
+.akhada-card .symbol{color:#b7783e}
+.akhada-heritage{background:linear-gradient(115deg,#fbf7ed,#efe4d1)}
+.akhada-heritage-panel{background:radial-gradient(circle at 50% 0%,rgba(201,164,92,.22),transparent 45%),linear-gradient(145deg,#183b2d,#284c35)}
+.akhada-channel{background:linear-gradient(105deg,#ead9bc,#f5ead8);border-top:3px solid #bd8745}
+.akhada-channel .akhada-btn{box-shadow:0 8px 18px rgba(89,55,26,.14)}
+@media(max-width:850px){.akhada-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.akhada-photo:last-child{grid-column:1/-1}.akhada-photo:last-child img{height:280px}}
+@media(max-width:580px){.akhada-gallery{padding:55px 0}.akhada-photo-grid{grid-template-columns:1fr;gap:16px}.akhada-photo:last-child{grid-column:auto}.akhada-photo img{height:230px}.akhada-photo:last-child img{height:230px}.akhada-photo-credit{text-align:left}}
+
+</style>
 
   <!-- Consistent Ashtangaa Yoga brand styling -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1442,6 +1473,17 @@ body{background:#fbfaf5}
 <div class="akhada-stats"><span><b>Gada &amp; Mudgar</b><small>Indian mace &amp; club training</small></span><span><b>Dand-Baithak</b><small>Traditional bodyweight vyayam</small></span><span><b>Kalaripayattu</b><small>Kerala martial arts tradition</small></span></div>
 </div></section>
 <section class="akhada-intro" id="training"><div class="container two-col"><div><label>THE INDIAN PHYSICAL CULTURE</label><h2>Strength rooted in <em>tradition</em></h2><p>From the मिट्टी of the akhada to the Kalari of Kerala, India's physical traditions bring together strength, coordination, mobility, discipline and focused practice.</p><p>This page introduces traditional forms of <strong>Bharatiya Vyayam</strong> using names familiar in India and clear descriptions for students around the world.</p></div><div class="akhada-quote"><span>॥ बलं बुद्धिश्च तेजश्च ॥</span><p>Train with patience. Build control before intensity. Respect the tradition and your body's limits.</p><small>TRADITION • DISCIPLINE • ABHYASA</small></div></div></section>
+<section class="akhada-gallery" aria-label="Traditional Indian Akhada and Kalaripayattu photo gallery">
+ <div class="container">
+  <div class="akhada-heading"><label>HERITAGE IN MOTION</label><h2>Tradition, Strength &amp; Skill</h2><p>A glimpse of India's traditional physical culture and Kerala's martial movement heritage.</p></div>
+  <div class="akhada-photo-grid">
+   <figure class="akhada-photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/India_wrestling_akhara_training.jpg/500px-India_wrestling_akhara_training.jpg" alt="Traditional Indian wrestler training in an akhara" width="500" height="667" loading="lazy" decoding="async"><figcaption><strong>Akhada Vyayam</strong><span>Traditional Indian wrestling culture</span></figcaption></figure>
+   <figure class="akhada-photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Indian_Clubs_and_co.jpg/640px-Indian_Clubs_and_co.jpg" alt="Traditional Indian exercise clubs used for club swinging practice" width="640" height="480" loading="lazy" decoding="async"><figcaption><strong>Mudgar &amp; Indian Clubs</strong><span>Traditional club-training heritage</span></figcaption></figure>
+   <figure class="akhada-photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Kalaripayattu_warriors.jpg/960px-Kalaripayattu_warriors.jpg" alt="Kalaripayattu practitioners demonstrating traditional martial movement" width="960" height="640" loading="lazy" decoding="async"><figcaption><strong>Kalaripayattu</strong><span>Kerala's traditional martial art</span></figcaption></figure>
+  </div>
+  <p class="akhada-photo-credit">Photo credits: Paratha Sarathi Sahana (CC BY 2.0), Igor1167 (CC BY-SA 4.0), KaustubhShrm (CC BY-SA 4.0). Images are displayed from Wikimedia Commons resized thumbnails. <a href="https://commons.wikimedia.org/wiki/File:India_wrestling_akhara_training.jpg" target="_blank" rel="noopener noreferrer">Akhara image</a> · <a href="https://commons.wikimedia.org/wiki/File:Indian_Clubs_and_co.jpg" target="_blank" rel="noopener noreferrer">Indian clubs image</a> · <a href="https://commons.wikimedia.org/wiki/File:Kalaripayattu_warriors.jpg" target="_blank" rel="noopener noreferrer">Kalari image</a>.</p>
+ </div>
+</section>
 <section class="akhada-practices"><div class="container"><div class="akhada-heading"><label>EXPLORE THE PRACTICES</label><h2>Traditional Vyayam &amp; Martial Movement</h2><p>Indian names first, with international descriptions to make each practice easy to understand.</p></div><div class="akhada-grid">
 <article class="akhada-card"><small>01</small><div class="symbol">⚒</div><h3>Gada Vyayam</h3><h4>Indian Mace Training</h4><p>Traditional gada movements and controlled swings to develop coordination, grip, shoulder control and whole-body strength.</p><a href="https://youtube.com/@themukesh.k?si=vP_5mBRXtIHPSfP5" target="_blank" rel="noopener noreferrer">Watch training videos ↗</a></article>
 <article class="akhada-card"><small>02</small><div class="symbol">◉</div><h3>Mudgar &amp; Jori</h3><h4>Indian Club Training</h4><p>Practice with traditional wooden clubs, focusing on rhythm, mobility, balance and progressive strength.</p><a href="https://youtube.com/@themukesh.k?si=vP_5mBRXtIHPSfP5" target="_blank" rel="noopener noreferrer">Watch training videos ↗</a></article>
