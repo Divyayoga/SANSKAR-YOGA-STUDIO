@@ -1219,6 +1219,64 @@ letter-spacing: 1.2px;
   .ay-header .ay-nav-group.ay-open>.ay-dropdown{display:block!important}
 }
 </style>
+<style id="premium-pricing-design">
+/* Premium pricing page refresh — page-specific styles only */
+:root{--price-green:#123f35;--price-green2:#1e604d;--price-gold:#c9a45c;--price-cream:#fbfaf5;--price-mint:#edf5ef;--price-ink:#203b32}
+body{background:#fbfaf5}
+#group-pricing{background:linear-gradient(180deg,#f2f7f1 0%,#fff 100%);padding:82px 0}
+#personal-pricing{background:linear-gradient(180deg,#fff 0%,#f3f7f2 100%);padding:82px 0}
+#specialized-programs{background:linear-gradient(135deg,#123f35,#1e604d);color:#fff;padding:72px 0}
+#specialized-programs h2,#specialized-programs p{color:#fff}
+#specialized-programs .eyebrow{color:#e4c77e}
+#specialized-programs .btn{background:#c9a45c;color:#123f35;border:1px solid #c9a45c}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,rgba(7,39,30,.97),rgba(18,63,53,.88)),url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=2000&q=85') center/cover!important;padding:92px 0 88px!important}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(201,164,92,.28);border-radius:50%;right:-90px;top:-120px;box-shadow:0 0 0 35px rgba(201,164,92,.05),0 0 0 75px rgba(201,164,92,.035);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero .eyebrow{color:#e6c77d}
+.hero h1,.hero h1 span{color:#fff!important}
+.hero p{color:rgba(255,255,255,.88);font-size:17px;max-width:680px;margin:0 0 27px}
+.hero .btn-primary{background:#c9a45c!important;color:#173a2e!important;box-shadow:0 9px 24px rgba(0,0,0,.15)}
+.hero .btn-outline{border:1px solid rgba(255,255,255,.65)!important;color:#fff!important;background:rgba(255,255,255,.08)!important}
+.hero .btn{min-height:48px;padding:14px 23px}
+.group-intro,.section-head{max-width:780px;margin:0 auto 38px;text-align:center}
+.group-intro .eyebrow,.section-head .eyebrow{color:#a47d32}
+.group-intro h2,.section-head h2{font-size:clamp(36px,5vw,52px);margin-bottom:12px}
+.group-intro p,.section-head p{color:#64746b}
+.group-pricing-grid,.personal-pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.group-price-card,.personal-price-card{position:relative;display:flex;flex-direction:column;min-width:0;padding:29px 25px 25px;background:#fff;border:1px solid #e1e9df;border-radius:22px;box-shadow:0 12px 32px rgba(18,63,53,.07);transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden}
+.group-price-card:before,.personal-price-card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#1e604d,#c9a45c)}
+.group-price-card:hover,.personal-price-card:hover{transform:translateY(-7px);box-shadow:0 20px 42px rgba(18,63,53,.13);border-color:#c9a45c}
+.group-price-card h3,.personal-price-card h3{font-size:27px;margin:4px 0 8px;color:#123f35}
+.group-price,.personal-price{font-size:clamp(30px,3vw,37px);font-weight:800;line-height:1.2;letter-spacing:-1px;color:#176b42;margin:12px 0 16px}
+.group-price small,.personal-price small{font-size:13px;letter-spacing:0;font-weight:600;color:#758179}
+.group-price-card ul,.personal-price-card ul{list-style:none;padding:0;margin:14px 0 24px;flex:1}
+.group-price-card li,.personal-price-card li{position:relative;padding:8px 0 8px 27px;border-bottom:1px solid #eff2ed;color:#56675e;font-size:13px}
+.group-price-card li:before,.personal-price-card li:before{content:"✓";position:absolute;left:2px;top:7px;width:18px;height:18px;display:grid;place-items:center;border-radius:50%;background:#e8f3e9;color:#176b42;font-size:11px;font-weight:800}
+.group-price-card .btn,.personal-price-card .btn{width:100%;min-height:48px;margin-top:auto;padding:13px 15px;border-radius:12px;background:#176b42;color:#fff;font-size:13px;font-weight:750;text-align:center;box-shadow:0 7px 16px rgba(23,107,66,.16)}
+.group-price-card .btn:hover,.personal-price-card .btn:hover{background:#123f35;transform:translateY(-2px)}
+.group-price-card:nth-child(2),.personal-price-card:nth-child(2){border:2px solid #c9a45c;box-shadow:0 16px 38px rgba(151,116,43,.13)}
+.group-price-card:nth-child(2):after,.personal-price-card:nth-child(2):after{content:"POPULAR";position:absolute;right:-33px;top:18px;transform:rotate(36deg);width:125px;padding:5px 0;text-align:center;background:#c9a45c;color:#173a2e;font-size:9px;font-weight:900;letter-spacing:1px}
+.group-international{max-width:980px;margin:36px auto 0;padding:28px;background:linear-gradient(135deg,#123f35,#1e604d);border-radius:22px;color:#fff;box-shadow:0 15px 35px rgba(18,63,53,.16)}
+.group-international h3{color:#fff;text-align:center;font-size:29px;margin-bottom:20px}
+.group-international-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.group-international-grid>div{padding:17px 12px;text-align:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:15px}
+.group-international-grid strong{display:block;color:#f0d38c;font-size:30px;line-height:1.2}
+.group-international-grid span{display:block;color:rgba(255,255,255,.85);font-size:12px;margin-top:5px}
+.international-booking{text-align:center;margin-top:20px}
+.international-booking .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 21px;border-radius:12px;background:#c9a45c;color:#123f35;font-weight:800}
+.group-price-note,.personal-price-note{max-width:850px;margin:20px auto 0;text-align:center;color:#748078;font-size:13px}
+.personal-demo{max-width:900px;margin:34px auto 0;padding:30px 24px;background:linear-gradient(120deg,#fff8e8,#fff);border:1px solid #e8d5a7;border-radius:22px;text-align:center;box-shadow:0 12px 28px rgba(151,116,43,.08)}
+.personal-demo:before{content:"FREE INTRODUCTORY SESSION";display:inline-block;margin-bottom:10px;padding:5px 12px;border-radius:30px;background:#f6e8c8;color:#806024;font-size:10px;font-weight:900;letter-spacing:1.3px}
+.personal-demo strong{display:block;color:#123f35;font-family:'Cormorant Garamond',serif;font-size:29px}
+.personal-demo p{margin:7px auto 17px;color:#66756d}
+.personal-demo .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 23px;border-radius:12px;background:#176b42;color:#fff;font-weight:800}
+.personal-demo .btn:hover{background:#123f35}
+#specialized-programs .section-head{margin-bottom:22px}
+#specialized-programs .btn{display:inline-flex;min-height:48px;padding:13px 24px;border-radius:12px;font-weight:800}
+@media(max-width:900px){.group-pricing-grid,.personal-pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.group-price-card:last-child,.personal-price-card:last-child{grid-column:auto}}
+@media(max-width:620px){#group-pricing,#personal-pricing{padding:60px 0}.hero{padding:68px 0 62px!important}.hero .hero-grid{min-height:0!important}.hero h1{font-size:clamp(39px,11vw,54px)}.hero-buttons{display:grid;grid-template-columns:1fr;gap:11px;max-width:340px}.hero-buttons .btn{width:100%}.group-pricing-grid,.personal-pricing-grid{grid-template-columns:1fr;gap:17px}.group-price-card,.personal-price-card{padding:25px 22px}.group-international{padding:22px 16px}.group-international-grid{grid-template-columns:1fr;gap:9px}.group-international-grid>div{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;text-align:left}.group-international-grid strong{font-size:25px}.group-international-grid span{margin:0;text-align:right}.international-booking .btn,.personal-demo .btn{width:100%}.personal-demo{padding:25px 18px}}
+@media(prefers-reduced-motion:reduce){.group-price-card,.personal-price-card,.group-price-card .btn,.personal-price-card .btn{transition:none}}
+</style>
 </head>
 
 <body>
@@ -1412,6 +1470,7 @@ letter-spacing: 1.2px;
           <div><strong>$189</strong><span>Half-Yearly · 6 months</span></div>
         </div>
       </div>
+      <div class="international-booking"><a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20am%20interested%20in%20the%20International%20Online%20Group%20Yoga%20packages.%20Please%20share%20the%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire About International Group Classes</a></div>
       <p class="group-price-note">To request a place, message Mukesh on WhatsApp. Batch availability, time-zone suitability and joining details will be confirmed personally. No online payment is collected on this website.</p>
     </div>
   </section><!-- PERSONAL YOGA PACKAGES -->
@@ -1457,6 +1516,7 @@ letter-spacing: 1.2px;
         <div><strong>$570</strong><span>Quarterly · 60 Sessions</span></div>
         <div><strong>$1,080</strong><span>Half-Yearly · 120 Sessions</span></div>
       </div>
+      <div class="international-booking"><a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20am%20interested%20in%20International%20Personal%20Yoga%20packages.%20Please%20share%20the%20available%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire About International Personal Yoga</a></div>
     </div>
     <p class="personal-price-note">Personal session timing is confirmed directly. A minimum of 12 hours' notice is requested for personal-session rescheduling. All bookings and enquiries are handled on WhatsApp; no online payment is collected on this website.</p>
   </div>
