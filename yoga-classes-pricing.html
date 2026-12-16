@@ -1273,6 +1273,28 @@ body{background:#fbfaf5}
 .personal-demo .btn:hover{background:#123f35}
 #specialized-programs .section-head{margin-bottom:22px}
 #specialized-programs .btn{display:inline-flex;min-height:48px;padding:13px 24px;border-radius:12px;font-weight:800}
+/* Trust banner and additional group plan cards */
+.trust-banner{margin:0 auto 38px;padding:32px;background:linear-gradient(135deg,#123f35,#1e604d);border:1px solid rgba(201,164,92,.55);border-radius:24px;color:#fff;box-shadow:0 16px 38px rgba(18,63,53,.14)}
+.trust-heading{text-align:center;max-width:700px;margin:0 auto 25px}
+.trust-heading .eyebrow{color:#e8cb85}
+.trust-heading h3{color:#fff;font-size:clamp(29px,4vw,38px);margin:0 0 8px}
+.trust-heading p{color:rgba(255,255,255,.82);font-size:14px;margin:0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.trust-item{padding:19px 16px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:16px}
+.trust-icon{display:grid;place-items:center;width:37px;height:37px;margin-bottom:12px;border-radius:50%;background:rgba(201,164,92,.2);color:#f0d38c;font-size:20px}
+.trust-item strong{display:block;color:#fff;font-size:14px;line-height:1.4;margin-bottom:7px}
+.trust-item>span:last-child{display:block;color:rgba(255,255,255,.8);font-size:12px;line-height:1.6}
+.group-price-card .plan-ribbon{align-self:flex-start;display:inline-block;margin:0 0 12px;padding:6px 10px;border-radius:30px;background:#f7e9c7;color:#775719;font-size:10px;font-weight:900;letter-spacing:.8px}
+.group-price-card .lite-ribbon{background:#e7f1e9;color:#1e604d}
+.group-price-card .regular-price{font-size:12px;color:#7a817c;margin:-8px 0 10px}
+.group-price-card .regular-price s{color:#8c7460}
+.group-price-card.starter-offer{border:2px solid #c9a45c;background:linear-gradient(180deg,#fffdf7,#fff)}
+.group-price-card.starter-offer:before{height:6px;background:linear-gradient(90deg,#c9a45c,#e6cc8d)}
+.group-price-card.standard-group{border:2px solid #c9a45c}
+.group-price-card.standard-group:after{content:"STANDARD PLAN";position:absolute;right:-34px;top:18px;transform:rotate(36deg);width:130px;padding:5px 0;text-align:center;background:#c9a45c;color:#173a2e;font-size:8px;font-weight:900;letter-spacing:.7px}
+.group-price-card.lite-group{border-color:#b8d2bd}
+@media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.trust-banner{padding:25px 18px;margin-bottom:27px;border-radius:19px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{padding:16px}.group-price-card.standard-group:after{right:-39px}}
 @media(max-width:900px){.group-pricing-grid,.personal-pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.group-price-card:last-child,.personal-price-card:last-child{grid-column:auto}}
 @media(max-width:620px){#group-pricing,#personal-pricing{padding:60px 0}.hero{padding:68px 0 62px!important}.hero .hero-grid{min-height:0!important}.hero h1{font-size:clamp(39px,11vw,54px)}.hero-buttons{display:grid;grid-template-columns:1fr;gap:11px;max-width:340px}.hero-buttons .btn{width:100%}.group-pricing-grid,.personal-pricing-grid{grid-template-columns:1fr;gap:17px}.group-price-card,.personal-price-card{padding:25px 22px}.group-international{padding:22px 16px}.group-international-grid{grid-template-columns:1fr;gap:9px}.group-international-grid>div{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;text-align:left}.group-international-grid strong{font-size:25px}.group-international-grid span{margin:0;text-align:right}.international-booking .btn,.personal-demo .btn{width:100%}.personal-demo{padding:25px 18px}}
 @media(prefers-reduced-motion:reduce){.group-price-card,.personal-price-card,.group-price-card .btn,.personal-price-card .btn{transition:none}}
@@ -1444,23 +1466,52 @@ body{background:#fbfaf5}
       <div class="group-intro">
         <div class="eyebrow">Simple &amp; Transparent Fees</div>
         <h2>Online Group Yoga Packages</h2>
-        <p>Live guided online classes, five days a week, with each session lasting 60 minutes.</p>
+        <p>Choose the practice frequency that suits your routine. Standard live group classes run five days a week for 60 minutes per session.</p>
       </div>
+
+      <div class="trust-banner" aria-label="Why choose Ashtangaa Yoga">
+        <div class="trust-heading">
+          <span class="eyebrow">The Ashtangaa Yoga Difference</span>
+          <h3>Why Choose Ashtangaa Yoga?</h3>
+          <p>Traditional knowledge, attentive instruction and a more personal online learning experience.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-item"><span class="trust-icon" aria-hidden="true">✦</span><strong>Government-Certified Instructor</strong><span>Learn with Mukesh, a government-certified yoga instructor with 10+ years of experience.</span></div>
+          <div class="trust-item"><span class="trust-icon" aria-hidden="true">◎</span><strong>Small, Limited Batches</strong><span>Focused group sizes allow closer attention to alignment and individual posture correction—not a crowded 100+ person call.</span></div>
+          <div class="trust-item"><span class="trust-icon" aria-hidden="true">❖</span><strong>Safety-Conscious Guidance</strong><span>Therapeutic, injury-aware instruction adapted to your ability, comfort and practice needs.</span></div>
+          <div class="trust-item"><span class="trust-icon" aria-hidden="true">◷</span><strong>Free 45-Minute 1-on-1 Demo</strong><span>Experience personal guidance in a complimentary introductory session before choosing a plan.</span></div>
+        </div>
+      </div>
+
       <div class="group-pricing-grid">
-        <article class="group-price-card">
-          <h3>Monthly</h3><div class="group-price">₹2,000 <small>/ month</small></div>
-          <ul><li>5 days per week</li><li>60-minute live sessions</li><li>Online group practice</li></ul>
-          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Monthly%20Online%20Group%20Yoga%20package%20(%E2%82%B92%2C000).%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
+        <article class="group-price-card starter-offer">
+          <span class="plan-ribbon">NEW STUDENT OFFER</span>
+          <h3>First-Month Starter Offer</h3>
+          <div class="group-price">₹1,299 <small>/ 1st month</small></div>
+          <p class="regular-price">Regular price: <s>₹2,000/month</s></p>
+          <ul><li>For first-time students only</li><li>5 days per week</li><li>60-minute live sessions</li><li>Online group practice</li></ul>
+          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20claim%20the%20New%20Student%20First-Month%20Starter%20Offer%20for%20Online%20Group%20Yoga%20at%20%E2%82%B91%2C299.%20Please%20share%20eligibility%2C%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Claim Starter Offer on WhatsApp</a>
+        </article>
+        <article class="group-price-card standard-group">
+          <h3>Standard Monthly</h3><div class="group-price">₹2,000 <small>/ month</small></div>
+          <ul><li>5 days per week</li><li>60-minute live sessions</li><li>Regular guided group practice</li></ul>
+          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Standard%20Monthly%20Online%20Group%20Yoga%20plan%20at%20%E2%82%B92%2C000%20per%20month%20(5%20days%20a%20week%2C%2060-minute%20live%20classes).%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
+        </article>
+        <article class="group-price-card lite-group">
+          <span class="plan-ribbon lite-ribbon">FLEXIBLE SCHEDULE</span>
+          <h3>Lite / Alternate-Day Plan</h3><div class="group-price">₹1,299 <small>/ month</small></div>
+          <ul><li>3 days per week</li><li>60-minute live sessions</li><li>Ideal for a lighter weekly schedule</li><li>Guided online group practice</li></ul>
+          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20am%20interested%20in%20the%20Lite%20Alternate-Day%20Online%20Group%20Yoga%20plan%20at%20%E2%82%B91%2C299%20per%20month%20(3%20days%20a%20week).%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Book Lite Plan on WhatsApp</a>
         </article>
         <article class="group-price-card">
           <h3>Quarterly</h3><div class="group-price">₹5,700 <small>/ 3 months</small></div>
           <ul><li>5 days per week</li><li>60-minute live sessions</li><li>Save 5% compared with monthly payments</li></ul>
-          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Quarterly%20Online%20Group%20Yoga%20package%20(%E2%82%B95%2C700%20for%203%20months).%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
+          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Quarterly%20Online%20Group%20Yoga%20package%20at%20%E2%82%B95%2C700%20for%203%20months.%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
         </article>
         <article class="group-price-card">
           <h3>Half-Yearly</h3><div class="group-price">₹10,800 <small>/ 6 months</small></div>
           <ul><li>5 days per week</li><li>60-minute live sessions</li><li>Save 10% compared with monthly payments</li></ul>
-          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Half-Yearly%20Online%20Group%20Yoga%20package%20(%E2%82%B910%2C800%20for%206%20months).%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
+          <a class="btn" href="https://wa.me/919785848405?text=Namaste%20Mukesh%20ji%2C%20I%20would%20like%20to%20book%20the%20Half-Yearly%20Online%20Group%20Yoga%20package%20at%20%E2%82%B910%2C800%20for%206%20months.%20Please%20share%20the%20available%20batch%20timings%20and%20joining%20details." target="_blank" rel="noopener noreferrer">Enquire &amp; Book on WhatsApp</a>
         </article>
       </div>
       <div class="group-international">
